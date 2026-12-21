@@ -38,6 +38,15 @@ gallery:
   - url: /assets/images/projects/frontierhelper-screen-2.webp
     image_path: /assets/images/projects/frontierhelper-screen-2.webp
     alt: "Booking Window & Blackout Calendar"
+  - url: /assets/images/projects/frontierhelper-screen-3.webp
+    image_path: /assets/images/projects/frontierhelper-screen-3.webp
+    alt: "Frontier Helper Screen 3"
+  - url: /assets/images/projects/frontierhelper-screen-4.webp
+    image_path: /assets/images/projects/frontierhelper-screen-4.webp
+    alt: "Frontier Helper Screen 4"
+  - url: /assets/images/projects/frontierhelper-screen-5.webp
+    image_path: /assets/images/projects/frontierhelper-screen-5.webp
+    alt: "Frontier Helper Screen 5"
 categories:
   - software
 tags:

@@ -4,12 +4,7 @@ title: "About Zobair"
 excerpt: "Some guy who likes to build"
 layout: single
 date: 2022-05-01
-modified: 2026-12-21
-sidebar:
-  - title: "Connect"
-    text: "Follow me for updates on my projects and learning journey."
-  - title: "Socials"
-    text: "[X (@zprimecreates)](https://x.com/zprimecreates)  \n[YouTube (@zprimecreates)](https://www.youtube.com/@zprimecreates)  \n[GitHub](https://github.com/zmsp)  \n[LinkedIn](https://www.linkedin.com/in/zshahadat)  \n[ZPrime Labs Apps](https://apps.shahadat.us)"
+last_modified_at: 2026-12-21
 ---
 
 {: .notice--primary}
@@ -33,7 +28,7 @@ I am passionate about being a well-rounded software engineer. SWE is a field tha
 ### Explore the Site
 
 - [**Projects**](/projects/): Learn about my latest software and hardware projects.
-- [**Posts/Notes**](/tags/): Read my learning notes and "Today I Learned" snippets.
+- [**Posts/Notes**](/blogs/): Read my learning notes and "Today I Learned" snippets.
 
 As I grow in my career, I am grateful to everyone who has guided me through my personal development and learning journey. Hopefully, these notes will inform some people on the tools, technologies, and practices I've encountered.
 

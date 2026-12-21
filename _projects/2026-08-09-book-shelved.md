@@ -38,6 +38,24 @@ gallery:
   - url: /assets/images/projects/bookshelved-screen-2.webp
     image_path: /assets/images/projects/bookshelved-screen-2.webp
     alt: "Audiobook Player Interface"
+  - url: /assets/images/projects/bookshelved-screen-3.webp
+    image_path: /assets/images/projects/bookshelved-screen-3.webp
+    alt: "Book Shelved Screen 3"
+  - url: /assets/images/projects/bookshelved-screen-4.webp
+    image_path: /assets/images/projects/bookshelved-screen-4.webp
+    alt: "Book Shelved Screen 4"
+  - url: /assets/images/projects/bookshelved-screen-5.webp
+    image_path: /assets/images/projects/bookshelved-screen-5.webp
+    alt: "Book Shelved Screen 5"
+  - url: /assets/images/projects/bookshelved-screen-6.webp
+    image_path: /assets/images/projects/bookshelved-screen-6.webp
+    alt: "Book Shelved Screen 6"
+  - url: /assets/images/projects/bookshelved-screen-7.webp
+    image_path: /assets/images/projects/bookshelved-screen-7.webp
+    alt: "Book Shelved Screen 7"
+  - url: /assets/images/projects/bookshelved-screen-8.webp
+    image_path: /assets/images/projects/bookshelved-screen-8.webp
+    alt: "Book Shelved Screen 8"
 categories:
   - software
 tags:

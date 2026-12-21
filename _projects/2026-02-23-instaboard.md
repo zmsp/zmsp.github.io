@@ -69,6 +69,8 @@ tags:
 {% include feature_row %}
 
 * **Actionable Intelligence**: One-tap integration to add event dates to your calendar or get directions in Google Maps.
+* **Automatic URL Cleaning**: Strips tracking parameters and keeps visual mood boards tidy with relative timestamps.
+* **Refreshed Visual Boards & Offline Access**: Sharper dark mode cards, curated templates for food, travel, and wishlists, and 100% offline board access without an account.
 * **Privacy First**: Links are processed ephemerally with real-time metadata extraction.
 
 ## Screenshots

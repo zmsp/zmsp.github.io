@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-layout: archive
+layout: collection
 permalink: /projects/
 collection: projects
 entries_layout: grid
@@ -18,10 +18,3 @@ sort_order: reverse
 ---
 
 Welcome to my portfolio. Here you'll find a selection of my software and hardware projects, ranging from AI applications to system-level tools.
-
-<div class="grid__wrapper">
-  {% assign entries = site.projects | sort: 'date' | reverse %}
-  {% for post in entries %}
-    {% include archive-single.html type="grid" %}
-  {% endfor %}
-</div>

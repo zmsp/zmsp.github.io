@@ -39,6 +39,24 @@ gallery:
   - url: /assets/images/projects/salahtime-screen-2.webp
     image_path: /assets/images/projects/salahtime-screen-2.webp
     alt: "Screen Time Prayer Shield"
+  - url: /assets/images/projects/salahtime-screen-3.webp
+    image_path: /assets/images/projects/salahtime-screen-3.webp
+    alt: "Salah Time Screen 3"
+  - url: /assets/images/projects/salahtime-screen-4.webp
+    image_path: /assets/images/projects/salahtime-screen-4.webp
+    alt: "Salah Time Screen 4"
+  - url: /assets/images/projects/salahtime-screen-5.webp
+    image_path: /assets/images/projects/salahtime-screen-5.webp
+    alt: "Salah Time Screen 5"
+  - url: /assets/images/projects/salahtime-screen-6.webp
+    image_path: /assets/images/projects/salahtime-screen-6.webp
+    alt: "Salah Time Screen 6"
+  - url: /assets/images/projects/salahtime-screen-7.webp
+    image_path: /assets/images/projects/salahtime-screen-7.webp
+    alt: "Salah Time Screen 7"
+  - url: /assets/images/projects/salahtime-screen-8.webp
+    image_path: /assets/images/projects/salahtime-screen-8.webp
+    alt: "Salah Time Screen 8"
 categories:
   - software
 tags:
@@ -64,6 +82,7 @@ A lot of Islamic apps are loaded with ads or constantly asking for your location
 * **Calibrated Kaaba Qibla Locator**: Real-time magnetometer compass pointing directly toward the Kaaba in Mecca, complete with subtle haptic vibration cues upon exact alignment.
 * **Tactile Digital Tasbih**: Built-in Dhikr counter featuring smooth counting animations, milestone lap vibration feedback, and essential remembrance presets.
 * **Authentic Dua Collection**: Access categorized daily supplications featuring verified Arabic text, clear phonetic transliteration, and English translations.
+* **Multi-Language Support**: Available in English, Arabic, Hindi, Indonesian, and Urdu.
 * **100% Private & Ad-Free**: Zero tracking, zero telemetry, no third-party SDKs, and zero cloud backends. Your location and usage data never leave your device.
 
 ## Screenshots

@@ -38,6 +38,21 @@ gallery:
   - url: /assets/images/projects/receiptbox-screen-2.webp
     image_path: /assets/images/projects/receiptbox-screen-2.webp
     alt: "Organized Expense Management"
+  - url: /assets/images/projects/receiptbox-screen-3.webp
+    image_path: /assets/images/projects/receiptbox-screen-3.webp
+    alt: "ReceiptBox Screen 3"
+  - url: /assets/images/projects/receiptbox-screen-4.webp
+    image_path: /assets/images/projects/receiptbox-screen-4.webp
+    alt: "ReceiptBox Screen 4"
+  - url: /assets/images/projects/receiptbox-screen-5.webp
+    image_path: /assets/images/projects/receiptbox-screen-5.webp
+    alt: "ReceiptBox Screen 5"
+  - url: /assets/images/projects/receiptbox-screen-6.webp
+    image_path: /assets/images/projects/receiptbox-screen-6.webp
+    alt: "ReceiptBox Screen 6"
+  - url: /assets/images/projects/receiptbox-screen-7.webp
+    image_path: /assets/images/projects/receiptbox-screen-7.webp
+    alt: "ReceiptBox Screen 7"
 categories:
   - software
 tags:

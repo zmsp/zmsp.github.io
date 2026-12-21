@@ -7,25 +7,14 @@
 
 <!-- Custom CSS for project icons, teasers, and horizontal preview images centering -->
 <style>
-  /* Ensure project icon teasers in grid view are centered horizontally without cutoff */
-  .archive__item-teaser {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    overflow: hidden !important;
-    max-height: 220px !important;
-    background: rgba(0, 0, 0, 0.15);
-    border-radius: 12px;
-    padding: 8px;
+  /* Show full grid card thumbnails scaled to fit without cropping */
+  .entries-grid .archive__item-teaser {
+    max-height: 140px;
   }
-
-  .archive__item-teaser img {
-    max-height: 100% !important;
-    width: auto !important;
-    max-width: 100% !important;
-    object-fit: contain !important;
-    object-position: center !important;
-    margin: 0 auto !important;
+  .entries-grid .archive__item-teaser img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
   }
 
   /* Center align project sidebar logo/icon */
@@ -301,6 +290,48 @@
   });
 </script>
 
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Zobair Shahadat — TIL",
+  "alternateName": "TIL | Zobair",
+  "url": {{ site.url | append: "/" | jsonify }},
+  "description": {{ site.description | jsonify }}
+}
+</script>
+{% endif %}
+
+{% if page.collection == "posts" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 | jsonify }},
+  "image": {{ page.header.og_image | default: page.header.overlay_image | default: page.header.teaser | default: site.og_image | absolute_url | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Zobair Shahadat",
+    "url": {{ site.url | jsonify }}
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Zobair Shahadat",
+    "url": {{ site.url | jsonify }}
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ page.url | absolute_url | jsonify }}
+  }{% if page.tags and page.tags.size > 0 %},
+  "keywords": {{ page.tags | jsonify }}{% endif %}
+}
+</script>
+{% endif %}
+
 {% if page.collection == "projects" %}
 <script type="application/ld+json">
 {
@@ -313,6 +344,11 @@
   "image": {{ page.header.og_image | default: page.header.overlay_image | default: page.header.teaser | absolute_url | jsonify }},
   {% endif %}
   "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
   "author": {
     "@type": "Person",
     "name": "Zobair Shahadat",

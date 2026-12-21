@@ -20,7 +20,7 @@ title: "TIL"
 title_separator: "-"
 subtitle: "Projects, Lessons, and Adventures" # site tagline that appears below site title in masthead
 name: "Zobair"
-description: "Exploring Tech, Nature, and Beyond"
+description: "Software engineering notes, open-source projects, mobile apps, and AI/MCP automation guides by Zobair Shahadat."
 url: "https://www.zobairshahadat.com"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "zmsp/zmsp.github.io"
@@ -144,6 +144,10 @@ author:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/zmsp"
       rel: "me"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/zshahadat"
+      rel: "me"
     - label: "Apps"
       icon: "fas fa-fw fa-mobile-screen"
       url: "https://apps.shahadat.us"
@@ -167,6 +171,10 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/zmsp"
+      rel: "me"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/zshahadat"
       rel: "me"
     - label: "Apps"
       icon: "fas fa-fw fa-mobile-screen"
@@ -204,6 +212,12 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - attic
+  - scratch
+  - .codegraph
+  - .projectmem
+  - .rtk
+  - .context-mode
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
@@ -226,7 +240,7 @@ kramdown:
   auto_ids: true
   footnote_nr: 1
   entity_output: as_char
-  toc_levels: 1..6
+  toc_levels: 1..2
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
@@ -311,7 +325,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       comments: true
       share: true

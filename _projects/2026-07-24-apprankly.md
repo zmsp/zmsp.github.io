@@ -1,6 +1,6 @@
 ---
 title: "AppRankly — Open-Source App Store Analytics & ASO Studio"
-excerpt: "Stop constantly switching between App Store Connect and Google Play Console. AppRankly brings your iOS and Android performance metrics together into a single, self-hosted dashboard."
+excerpt: "Self-hosted dashboard unifying App Store Connect and Google Play Console metrics, reviews, and ASO tracking in one place."
 header:
   overlay_image: /assets/images/projects/apprankly-screen-1.webp
   overlay_filter: 0.75

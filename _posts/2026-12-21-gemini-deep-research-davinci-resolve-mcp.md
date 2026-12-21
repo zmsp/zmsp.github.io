@@ -1,6 +1,6 @@
 ---
-title: "From Low-Cost Gemini Deep Research to DaVinci Resolve: An End-to-End AI Video Pipeline"
-excerpt: "Pair low-cost Gemini Deep Research with Antigravity and davinci-resolve-mcp to turn structured research, chapter markers, and verified citations directly into a DaVinci Resolve Studio rough cut."
+title: "Gemini Deep Research to DaVinci Resolve: AI Pipeline"
+excerpt: "Connect low-cost Gemini Deep Research to Antigravity and davinci-resolve-mcp to turn structured research and citations into a Resolve Studio rough cut."
 date: 2026-12-21T12:50:00-05:00
 last_modified_at: 2026-12-21T12:50:00-05:00
 header:
@@ -178,39 +178,3 @@ If you want the lowest per-video cost and clean JSON output for `production_spec
 
 ### Where do I find the initial DaVinci Resolve MCP setup steps?
 See the companion guide: [Automating DaVinci Resolve with Antigravity and MCP](/posts/2026-11-17-davinci-resolve-antigravity-mcp/), or check my [Antigravity IDE setup guide](/posts/2026-06-03-antigravity-flutter-setup/).
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "From Low-Cost Gemini Deep Research to DaVinci Resolve: An End-to-End AI Video Pipeline",
-  "description": "Pair low-cost Gemini Deep Research with Antigravity and davinci-resolve-mcp to turn structured research, chapter markers, and verified citations directly into a DaVinci Resolve Studio rough cut.",
-  "image": "https://zobairshahadat.com/assets/images/posts/gemini-deep-research-davinci-mcp-hero.webp",
-  "author": {
-    "@type": "Person",
-    "name": "Zobair",
-    "url": "https://zobairshahadat.com"
-  },
-  "publisher": {
-    "@type": "Person",
-    "name": "Zobair"
-  },
-  "datePublished": "2026-12-21T12:50:00-05:00",
-  "dateModified": "2026-12-21T12:50:00-05:00",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://zobairshahadat.com/posts/2026-12-21-gemini-deep-research-davinci-resolve-mcp/"
-  },
-  "keywords": [
-    "Gemini Deep Research",
-    "Google Search Grounding",
-    "Antigravity",
-    "DaVinci Resolve Studio",
-    "Model Context Protocol",
-    "MCP",
-    "Video Editing Automation",
-    "Whisper AI",
-    "FFmpeg"
-  ]
-}
-</script>

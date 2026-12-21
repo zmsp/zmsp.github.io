@@ -1,6 +1,6 @@
 ---
 title: "Tesla Infotainment Portal"
-excerpt: "A Flutter Web SPA designed and optimized specifically for Tesla MCU2 hardware, featuring clock & weather, flight tracking, local events lookup, AI tools, and full-screen theater mode."
+excerpt: "Flutter Web SPA optimized for Tesla MCU2 hardware with clock, weather, flight tracking, local events, AI tools, and theater mode."
 header:
   overlay_image: /assets/images/projects/tesla-portal-screen-1.webp
   overlay_filter: 0.75

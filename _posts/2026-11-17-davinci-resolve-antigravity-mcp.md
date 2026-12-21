@@ -153,37 +153,3 @@ Every batch edit executed through `edit_engine` logs a snapshot in the local Con
 ### Where can I explore related developer automation?
 Check out my [Antigravity developer workflow setup](/posts/2026-06-03-antigravity-flutter-setup/) and explore more open-source tooling under [Projects](/projects/).
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Automating DaVinci Resolve with Antigravity and MCP",
-  "description": "Skip the bin sorting and dead-air trimming. Wire up Antigravity to DaVinci Resolve Studio over MCP and let the agent handle the mechanical editing work.",
-  "image": "https://zobairshahadat.com/assets/images/posts/davinci-resolve-antigravity-mcp-hero.webp",
-  "author": {
-    "@type": "Person",
-    "name": "Zobair",
-    "url": "https://zobairshahadat.com"
-  },
-  "publisher": {
-    "@type": "Person",
-    "name": "Zobair"
-  },
-  "datePublished": "2026-11-17T13:30:00-05:00",
-  "dateModified": "2026-11-17T13:30:00-05:00",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://zobairshahadat.com/posts/2026-11-17-davinci-resolve-antigravity-mcp/"
-  },
-  "keywords": [
-    "DaVinci Resolve",
-    "Antigravity",
-    "Model Context Protocol",
-    "MCP",
-    "Video Editing Automation",
-    "Whisper AI",
-    "FFmpeg"
-  ]
-}
-</script>
-

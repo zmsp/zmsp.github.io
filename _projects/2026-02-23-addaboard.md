@@ -66,6 +66,8 @@ What began as a side project (originally named *InstaBoard*) has grown into my m
 {% include feature_row %}
 
 * **Action-Oriented**: Everything is designed to be a checklist. One tap to add a recipe ingredient to your grocery list or a travel spot to your maps.
+* **Flyer & Ticket OCR Scanner**: Snap flyers or screenshots to automatically parse event dates, times, and venues.
+* **Offline Map & Agenda Views**: Browse saved travel spots and checklists across Calendar, Agenda, and Offline Map tabs with one-tap Apple/Google Maps and calendar export.
 * **Multi-Platform**: Available on iOS, Android, and Web with instant synchronization.
 
 ## Screenshots

@@ -36,9 +36,10 @@ tags:
 
 ## Key Features
 
-- **Multiple Categories**: Featuring tools to generate custom questions and curiated questions in categories like Tech, History, Science, Pop Culture, and Sports 
-- **Timed Challenges**: Test your reflexes and accuracy under pressure.
-- **Leaderboards**: Compete against friends and global trivia fans.
+- **Unlimited AI Trivia Packs**: Generate custom party quiz packs on any topic alongside curated categories like Tech, History, Science, Pop Culture, and Sports.
+- **Multiplayer Party Modes**: Switch between Classic Multiple Choice and Spot the Lie rounds.
+- **Voice-Hosted Game Show**: Built-in text-to-speech host and smooth Siri Remote D-pad navigation for Apple TV.
+- **Zero-Login Leaderboards**: Native Game Center leaderboards for uninterrupted living-room play.
 
 ## Screenshots
 

@@ -1,5 +1,5 @@
 ---
-title: "Learn Spanish Fast: The High-Frequency Word Strategy That Actually Works"
+title: "Learn Spanish Fast: High-Frequency Word Strategy"
 excerpt: "Skip phrasebooks. Learning high-frequency words paired with spaced repetition unlocks real conversation fast. Practical guide and tools."
 date: 2026-11-13
 last_modified_at: 2026-11-17

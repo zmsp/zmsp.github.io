@@ -51,6 +51,18 @@ gallery:
   - url: /assets/images/projects/period-screen-4.webp
     image_path: /assets/images/projects/period-screen-4.webp
     alt: "Period Tracker Screen 4"
+  - url: /assets/images/projects/period-screen-5.webp
+    image_path: /assets/images/projects/period-screen-5.webp
+    alt: "Period Tracker Screen 5"
+  - url: /assets/images/projects/period-screen-6.webp
+    image_path: /assets/images/projects/period-screen-6.webp
+    alt: "Period Tracker Screen 6"
+  - url: /assets/images/projects/period-screen-7.webp
+    image_path: /assets/images/projects/period-screen-7.webp
+    alt: "Period Tracker Screen 7"
+  - url: /assets/images/projects/period-screen-8.webp
+    image_path: /assets/images/projects/period-screen-8.webp
+    alt: "Period Tracker Screen 8"
 categories:
   - software
 tags:
@@ -68,7 +80,9 @@ I built this minimalist period tracker for friends and family who wanted a 100% 
 
 {% include feature_row %}
 
-* **Minimalist UI**: Clean interface focused on your calendar and cycle predictions.
+* **Home & Lock Screen Widgets**: View your current cycle phase and predictions directly from native widgets.
+* **Trends & Insights Dashboard**: Interactive cycle analysis and symptom pattern breakdowns.
+* **Minimalist UI**: Clean Material interface focused on your calendar and cycle predictions.
 * **Flutter Built**: Works smoothly on both iOS and Android.
 
 ## Screenshots
