@@ -300,3 +300,24 @@
     });
   });
 </script>
+
+{% if page.collection == "projects" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.excerpt | strip_html | strip_newlines | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  {% if page.header.og_image or page.header.overlay_image or page.header.teaser %}
+  "image": {{ page.header.og_image | default: page.header.overlay_image | default: page.header.teaser | absolute_url | jsonify }},
+  {% endif %}
+  "applicationCategory": "UtilitiesApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Zobair Shahadat",
+    "url": {{ site.url | jsonify }}
+  }
+}
+</script>
+{% endif %}

@@ -4,16 +4,16 @@ title: "About Zobair"
 excerpt: "Some guy who likes to build"
 layout: single
 date: 2022-05-01
-modified: 2022-05-01
+modified: 2026-12-21
 sidebar:
   - title: "Connect"
     text: "Follow me for updates on my projects and learning journey."
   - title: "Socials"
-    text: "[Twitter](https://twitter.com/littlebigcoder)  \n[GitHub](https://github.com/zmsp)  \n[LinkedIn](https://www.linkedin.com/in/zshahadat)"
+    text: "[X (@zprimecreates)](https://x.com/zprimecreates)  \n[YouTube (@zprimecreates)](https://www.youtube.com/@zprimecreates)  \n[GitHub](https://github.com/zmsp)  \n[LinkedIn](https://www.linkedin.com/in/zshahadat)  \n[ZPrime Labs Apps](https://apps.shahadat.us)"
 ---
 
 {: .notice--primary}
-**Welcome!** This is a TLI (Today I Learned) site where I share my learning notes, projects, and adventures in tech and beyond.
+**Welcome!** This is a TIL (Today I Learned) site where I share my learning notes, projects, and adventures in tech and beyond.
 
 I am passionate about being a well-rounded software engineer. SWE is a field that is constantly evolving and offers a lot of opportunities for creativity and innovation. I enjoy working with code and solving complex problems, and I am always looking for ways to improve my skills and knowledge. I am passionate about helping others learn and grow in their careers.
 
