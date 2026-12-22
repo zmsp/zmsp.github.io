@@ -1,12 +1,15 @@
-<!-- Google Fonts: Plus Jakarta Sans & Inter -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-  rel="stylesheet">
+{% if page.header.overlay_image %}
+<link rel="preload" as="image" href="{{ page.header.overlay_image | relative_url }}" fetchpriority="high">
+{% endif %}
 
 <!-- Custom CSS for project icons, teasers, and horizontal preview images centering -->
 <style>
+  /* Reserve masthead logo aspect ratio to prevent layout shift */
+  .site-logo img {
+    aspect-ratio: 106 / 112;
+    width: auto;
+  }
+
   /* Show full grid card thumbnails scaled to fit without cropping */
   .entries-grid .archive__item-teaser {
     max-height: 140px;

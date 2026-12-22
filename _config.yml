@@ -25,7 +25,7 @@ url: "https://www.zobairshahadat.com"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: "zmsp/zmsp.github.io"
 teaser: "/assets/images/500x300_preview.jpg" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo: "/assets/images/site-logo.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo: "/assets/images/site-logo-nav.webp" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title: "TIL | ZOBAIR" # overrides the website title displayed in the masthead, use " " for no title
 breadcrumbs: true # true, false (default)
 words_per_minute: 200
@@ -68,7 +68,7 @@ atom_feed:
   path: # blank (default) uses feed.xml
   hide: # true, false (default)
 search: true # true, false (default)
-search_full_content: true # true, false (default)
+search_full_content: false # true, false (default)
 search_provider: lunr # lunr (default), algolia, google
 algolia:
   application_id: # YOUR_APPLICATION_ID
@@ -114,7 +114,7 @@ fediverse:
 
 # Analytics
 analytics:
-  provider: "google-gtag" # false (default), "google", "google-universal", "custom"
+  provider: "custom" # false (default), "google", "google-universal", "custom"
   google:
     tracking_id: "G-TF5LP477RR"
     anonymize_ip: true # true, false (default)
